@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    
+}
+
+header{
+    position: relative;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.footer {
+    position: relative;
+    bottom: -100px;
+    width: 100%;
+    text-align: center;
+}
+
+.footer p {
+    position: relative;
+    z-index: 10;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 17px;
+
+}
+
+#wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 5;
+}
+
+
+.background-shapes {
+    position: relative;
+    height: auto;
+    width: 100%;
+    min-height: 1200px;
+    z-index: -1; 
+}
+
+.first-shape, .second-shape, .third-shape, .line-shape {
+    position: absolute;
+}
+
+.first-shape {
+    top: -155px;
+    right: 100px;
+}
+
+.third-shape {
+    top: 500px;
+    left: 600px;
+    transform: scale(1.5);
+}
+
+.line-shape {
+    top:-65px;
+    left: 1125px;
+
+}
+
+.title {
+    position: absolute;
+    z-index: 10;
+    top: 200px;
+    left:50px;
+
+}
+
+.title-description {
+    max-width: 800px;
+}
+
+#home-header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding-right: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#login {
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#login-img {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+a:hover {
+    color: #444241;
+    transform: scale(1.05);
+
+}

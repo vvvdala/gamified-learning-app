@@ -1,0 +1,13 @@
+.footer {
+    position: relative;
+    bottom: -100px;
+    width: 100%;
+    text-align: center;
+}
+
+#wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 5;
+}

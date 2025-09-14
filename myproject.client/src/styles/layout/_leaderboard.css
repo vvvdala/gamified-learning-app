@@ -1,0 +1,66 @@
+.leaderboard-container {
+    padding: 20px;
+    background: linear-gradient(90deg, rgba(252,82,41,1) 0%, rgba(254,180,123,1) 48%, rgba(159,255,0,1) 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.leaderboard-title {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+    padding: 12px;
+    text-align: left;
+    color: white;
+}
+
+.leaderboard-table th {
+    background: rgba(255, 255, 255, 0.2);
+    text-transform: uppercase;
+}
+
+.leaderboard-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.leaderboard-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.back-button-ld-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.back-button-ld {
+    padding: 10px 15px;
+    background: white;
+    color: #bde701;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}

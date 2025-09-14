@@ -1,0 +1,27 @@
+.background-shapes {
+    position: relative;
+    height: auto;
+    width: 100%;
+    min-height: 1200px;
+    z-index: -1;
+}
+
+.first-shape, .second-shape, .third-shape, .line-shape {
+    position: absolute;
+}
+
+.first-shape {
+    top: -155px;
+    right: 100px;
+}
+
+.third-shape {
+    top: 500px;
+    left: 600px;
+    transform: scale(1.5);
+}
+
+.line-shape {
+    top: -65px;
+    left: 1125px;
+}

@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import "base/_typography.css";
+@import "components/_links.css";
+@import "layout/_background.css";
+@import "layout/_footer.css";
+@import "layout/_header.css";
+@import "layout/_menu.css";
+@import "layout/_auth.css";
+@import "layout/_courses.css";
+@import "layout/_profile.css";
+@import "layout/_leaderboard.css";
+@import "layout/_coursePage.css";
+@import "layout/_conspect.css";
+@import "layout/_testing.css";
+@import "layout/_adminPanel.css";
